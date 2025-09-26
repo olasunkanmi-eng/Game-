@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(mightyu.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .WELCOME {
+            color: white;
+            font-size: 16px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+            margin: 20px auto;
+        }
+
+        .to {
+            border: 10px solid black;
+            border-radius: 20px;
+            width: 500px;
+            max-width: 90%;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+
+        s {
+            color: navy;
+        }
+
+        .intro {
+            font-size: 25px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+            margin: 30px auto;
+            max-width: 800px;
+        }
+
+        .log {
+            margin: 10px 0;
+        }
+
+        .red { color: red; }
+        .green { color: green; }
+        .blue { color: blue; }
+
+        .RULES {
+            color: black;
+            font-size: 16px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+
+        .RULES div {
+            list-style-type: none;
+            margin-top: 10px;
+        }
+
+        .RULES li {
+            margin: 5px 0;
+        }
+
+        .button {
+            border: 7px solid grey;
+            border-radius: 20px;
+            width: 200px;
+            height: 50px;
+            font-size: 30px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 40px auto;
+            background-color: gray;
+            color: whitesmoke;
+        }
+
+        .button a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background-color: darkgray;
+            transform: scale(1.05);
+            transition: all 0.3s ease;
+        }
+
+        .divider {
+            width: 700px;
+            max-width: 90%;
+            margin: 30px auto;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Media Queries for Responsive Design */
+
+        /* Large screens (desktops) */
+        @media screen and (min-width: 1200px) {
+            .intro {
+                font-size: 28px;
+            }
+            .button {
+                width: 250px;
+                height: 60px;
+                font-size: 35px;
+            }
+        }
+
+        /* Medium screens (tablets) */
+        @media screen and (max-width: 768px) {
+            .to {
+                width: 400px;
+                height: 60px;
+                border-width: 8px;
+            }
+
+            .WELCOME {
+                font-size: 14px;
+            }
+
+            .intro {
+                font-size: 20px;
+                padding: 0 10px;
+            }
+
+            .button {
+                width: 180px;
+                height: 45px;
+                font-size: 25px;
+                border-width: 5px;
+            }
+
+            .RULES {
+                font-size: 14px;
+                padding: 0 20px;
+            }
+
+            footer {
+                font-size: 14px;
+                padding: 15px;
+            }
+        }
+
+        /* Small screens (mobile phones) */
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 10px;
+                background-size: contain;
+            }
+
+            .to {
+                width: 300px;
+                height: 50px;
+                border-width: 6px;
+            }
+
+            .WELCOME {
+                font-size: 12px;
+            }
+
+            .WELCOME h1 {
+                font-size: 18px;
+            }
+
+            .intro {
+                font-size: 16px;
+                margin: 20px auto;
+            }
+
+            .log br {
+                display: none;
+            }
+
+            .button {
+                width: 150px;
+                height: 40px;
+                font-size: 20px;
+                border-width: 4px;
+            }
+
+            .RULES {
+                font-size: 12px;
+            }
+
+            .divider {
+                width: 90%;
+            }
+
+            footer {
+                font-size: 12px;
+                padding: 10px;
+                margin-top: 30px;
+            }
+
+            footer br {
+                display: none;
+            }
+        }
+
+        /* Extra small screens */
+        @media screen and (max-width: 320px) {
+            .to {
+                width: 280px;
+                height: 45px;
+            }
+
+            .WELCOME h1 {
+                font-size: 16px;
+            }
+
+            .intro {
+                font-size: 14px;
+            }
+
+            .button {
+                width: 130px;
+                height: 35px;
+                font-size: 18px;
+            }
+        }
+
+        /* Landscape orientation on mobile */
+        @media screen and (max-height: 500px) and (orientation: landscape) {
+            body {
+                background-attachment: scroll;
+            }
+
+            .intro {
+                margin: 15px auto;
+            }
+
+            .button {
+                margin: 20px auto;
+            }
+
+            footer {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="WELCOME to">
+        <h1><s>WELCOME TO MY GAME</s></h1>
+    </div>
+
+    <section>
+        <div class="intro">
+            <p class="log red">Here is the intro to my game</p>
+            <p class="log green">This game is made with the use of website developer <br> tools HTML, CSS & JAVASCRIPT.</p>
+            <p class="log blue">The purpose of the game is to try and guess the<br> correct random number, the system choose before the given <br>score run out. It is fun to play and relaxing and a way to pass time.</p>
+        </div>
+    </section>
+    
+    <div class="divider">
+        <hr>
+    </div>
+
+    <section>
+        <div class="RULES">
+            <h3>RULES</h3>
+            <div>
+                <li>Guess the number</li>
+                <li>Between 1 - 20</li>
+                <li>Before your SCORE runs out</li>
+                <li>GOOD LUCK</li>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="button">
+           <a href="responsive_guess_game.html">PLAY</a>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <p>The game was introduced by my tutor and I had to work on it to make my own, <br> But it all thanks to Mr Mahmood for guiding me all the way through.</p>
+        </div>
+    </footer>
+</body>
+</html>
